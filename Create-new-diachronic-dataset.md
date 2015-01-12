@@ -1,4 +1,4 @@
-**URL: http://\<server\>:\<port\>/<webapp_name>/archive/dataset**
+**URL: http://\<server\>:\<port\>/\<webapp_name\>/archive/dataset**
 
 **HTTP method: POST**
 
