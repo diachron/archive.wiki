@@ -1,16 +1,20 @@
 **URL: http://\<server\>:\<port\>/\<webapp_name\>/archive/dataset**
-
+***
 **HTTP method: POST**
-
+***
 **Parameters:**
-datasetName:
-label:
-creator:
 
+**datasetName:** A name for the diachronic dataset that it will be used in the creation of the diachronic dataset id (URI). Mandatory
+
+**label:** A label for the diachronic dataset. Optional
+
+**creator:** The creator of the diachronic dataset. Optional.
+
+***
 
 The method can accept the input parameter of the request in two ways:
 
-1. Submit the parameters as standard html form parameters where the form's enctype can be configured either as "application/x-www-form-urlencoded" or as "multipart/form-data". In case of submitting programmatically and not through a browser ensure the http request includes in as a content type header one of the above.
+1. Submit the parameters as standard html form parameters where the form's enctype can be configured either as "application/x-www-form-urlencoded" or as "multipart/form-data". In case of submitting programmatically and not through a browser ensure the http request includes a content type http header with one of the above values.
 
 2. Submit the http request using the content type header with value "application/json" and set the request parameters in a JSON object included in the request body. For example
 
